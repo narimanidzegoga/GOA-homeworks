@@ -43,20 +43,23 @@ for (let i = 0; i < 30; i++){
 console.log(total)
 // გამოიყენეთ for loop 4-ის გამრავლების ცხრილის დასაბეჭდად (4 × 1-დან 4 × 10-მდე).
 
-for (let i = 0; i < 10; i++){
-    console.log(i * 4)
+for (let i = 1; i < 10; i++){
+    console.log(`4 x ${i}`)
 }
-// გამოიყენეთ for ლუპი, რათა დათვალოთ სიმბოლოების რაოდენობა სტრიქონში "Academy" და დაბეჭდოთ შედეგი.
-word = academy
-for (let i = 0; 1;i++){
 
+// გამოიყენეთ for ლუპი, რათა დათვალოთ სიმბოლოების რაოდენობა სტრიქონში "Academy" და დაბეჭდოთ შედეგი.
+let word = "academy"
+let count = 0
+for (let i = 0; i <= word.length;i++){
+    count = count + 1
 }
+console.log(count)
 // გამოიყენეთ for ციკლი „დიახ“-ის დასაბეჭდად, თუ რიცხვი 5-ზე ნაკლებია და „არა“, თუ ის აღწევს ან აღემატება 5-ს. რიცხვების შუალედად აიღეთ -10 და 10.
 for (let i = -10; i <= 10; i++){
     if (i < 5){
         console.log("დიახ")
     } 
-    if (i >= 5){
+    else{
         console.log("არა")
     }
 }
@@ -64,3 +67,4 @@ for (let i = -10; i <= 10; i++){
 for (let i = 20; i > 10; i--){
     console.log(i)
 }
+

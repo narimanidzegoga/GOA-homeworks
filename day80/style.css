@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  background-color: #f2f2f2;
+  color: #191826;
+  display: flex;
+  justify-content: center;
+}
+
+.page-wrapper {
+  width: 375px;
+  background-color: #fcfaf9;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.bg-main-mobile {
+  width: 281px;
+  height: 480px;
+  position: absolute;
+  top: -104px;
+  right: -46px;
+}
+
+.bg-main-desktop {
+  display: none;
+}
+
+.bg-pattern-1 {
+  display: none;
+}
+
+.hero-header {
+  padding-top: 40px;
+  padding-left: 24px;
+  padding-right: 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.header-logo {
+  width: 146px;
+  height: 32px;
+  margin-bottom: 64px;
+}
+
+.hero-text-box {
+  width: 327px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-title {
+  width: 327px;
+  height: 144px;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 700;
+  letter-spacing: -0.45px;
+  color: #191826;
+  margin-bottom: 20px;
+}
+
+.hero-description {
+  width: 327px;
+  height: 156px;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  color: #191826;
+}
+
+.showcase-wrapper {
+  width: 375px;
+  height: 1024px;
+  margin-top: 68px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.dark-card {
+  width: 375px;
+  height: 600px;
+  background-color: #191826;
+  border-radius: 12px;
+  position: absolute;
+  top: 98px;
+  left: 0px;
+  overflow: hidden;
+  display: flex;
+}
+
+.pattern-bg {
+  width: 280px;
+  height: 420px;
+  position: absolute;
+  top: 0px;
+  left: 48px;
+}
+
+.pricing-card {
+  width: 375px;
+  height: 546px;
+  background-color: #fa7453;
+  border-radius: 12px;
+  position: absolute;
+  top: 478px;
+  left: 0px;
+  padding-top: 48px;
+  padding-left: 36px;
+  padding-right: 37px;
+  padding-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.phone-mockup {
+  width: 209px;
+  height: 430px;
+  position: absolute;
+  top: 0px;
+  left: 81px;
+}
+
+.pricing-title {
+  width: 302px;
+  height: 40px;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: 0px;
+  color: #fcfaf9;
+  margin-bottom: 12px;
+}
+
+.pricing-description {
+  width: 302px;
+  height: 140px;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  color: #fcfaf9;
+  margin-bottom: 36px;
+}
+
+.price-row {
+  width: 165px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: 6px;
+  margin-bottom: 32px;
+}
+
+.price-amount {
+  font-size: 65px;
+  line-height: 52px;
+  font-weight: 700;
+  color: #fcfaf9;
+}
+
+.price-period {
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: 400;
+  letter-spacing: -0.2px;
+  color: #fcfaf9;
+}
+
+.btn-ios {
+  width: 296px;
+  height: 61px;
+  background-color: #191826;
+  color: #fcfaf9;
+  border: none;
+  border-radius: 12px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: -0.18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-left: 6px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.btn-android {
+  width: 296px;
+  height: 61px;
+  background-color: #fcfaf9;
+  color: #191826;
+  border: none;
+  border-radius: 12px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 18px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: -0.18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.btn-icon {
+  width: 17px;
+  height: 20px;
+}
+
+.footer-section {
+  width: 327px;
+  margin-top: 64px;
+  margin-left: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-info {
+  width: 327px;
+  height: 169px;
+  margin-bottom: 64px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  width: 146px;
+  height: 32px;
+  margin-bottom: 32px;
+}
+
+.footer-text {
+  width: 327px;
+  height: 105px;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+  letter-spacing: 0px;
+  color: #191826;
+}
+
+.footer-email {
+  font-weight: 700;
+}
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-icon {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+@media screen and (min-width:1440px){
+  .page-wrapper {
+    width: 1440px;
+    padding-bottom: 91px;
+  }
+
+  .bg-main-mobile {
+    display: none;
+  }
+
+  .bg-main-desktop {
+    display: block;
+    width: 1613px;
+    height: 1758px;
+    position: absolute;
+    top: -112px;
+    left: -146px;
+  }
+
+  .bg-pattern-1 {
+    display: block;
+    width: 312px;
+    height: 468px;
+    position: absolute;
+    top: -40px;
+    right: 0px;
+  }
+
+  .hero-header {
+    padding-top: 62px;
+    padding-left: 165px;
+    padding-right: 0px;
+  }
+
+  .header-logo {
+    margin-bottom: 127px;
+  }
+
+  .hero-text-box {
+    width: 1015px;
+    height: 300px;
+  }
+
+  .hero-title {
+    width: 1015px;
+    height: 176px;
+    font-size: 88px;
+    line-height: 88px;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+  }
+
+  .hero-description {
+    width: 825px;
+    height: 102px;
+    font-size: 20px;
+    line-height: 34px;
+  }
+
+  .showcase-wrapper {
+    width: 1110px;
+    height: 928px;
+    margin-top: 108px;
+    margin-left: 165px;
+  }
+
+  .dark-card {
+    width: 1110px;
+    height: 600px;
+    top: 213px;
+    left: 0px;
+  }
+
+  .pattern-bg {
+    width: 312px;
+    height: 468px;
+    top: -40px;
+    left: 336px;
+  }
+
+  .phone-mockup {
+    width: 312px;
+    height: 642px;
+    top: 0px;
+    left: 102px;
+  }
+
+  .pricing-card {
+    width: 446px;
+    height: 625px;
+    top: 303px;
+    left: 569px;
+    padding-top: 58px;
+    padding-left: 54px;
+    padding-right: 59px;
+    padding-bottom: 48px;
+  }
+
+  .pricing-title {
+    width: 333px;
+    height: 52px;
+    font-size: 40px;
+    line-height: 52px;
+    margin-bottom: 22px;
+  }
+
+  .pricing-description {
+    width: 333px;
+    height: 170px;
+    font-size: 20px;
+    line-height: 34px;
+    margin-bottom: 39px;
+  }
+
+  .price-row {
+    margin-left: 0px;
+    margin-bottom: 46px;
+  }
+
+  .btn-ios {
+    width: 333px;
+    margin-left: 0px;
+  }
+
+  .btn-android {
+    width: 333px;
+    margin-left: 0px;
+  }
+
+  .footer-section {
+    width: 1110px;
+    height: 79px;
+    margin-top: 87px;
+    margin-left: 165px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-info {
+    width: 642px;
+    height: 79px;
+    margin-bottom: 0px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .footer-logo {
+    margin-bottom: 0px;
+  }
+
+  .footer-text {
+    width: 366px;
+    height: 79px;
+  }
+}
