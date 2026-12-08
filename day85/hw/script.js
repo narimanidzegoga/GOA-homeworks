@@ -94,6 +94,7 @@
 // let numbers = [10, 20, 30, 40, 50];
 // while ციკლით გადაუარე მასივს.
 // დაბეჭდე ყველა ელემენტი.
+
 // let numbers = [10, 20, 30, 40, 50]
 // let i = 0
 // while (i < numbers.length){
@@ -106,6 +107,7 @@
 // let numbers = [3, 8, 12, 5, 17, 20, 9];
 // გადაუარე მასივს while-ით.
 // დაბეჭდე მხოლოდ ლუწი რიცხვები.
+
 // let numbers = [3, 8, 12, 5, 17, 20, 9]
 // let i = 0
 // while(i < numbers.length){
@@ -119,6 +121,7 @@
 // შექმენი მასივი:
 // let numbers = [4, 15, 7, 22, 9, 30, 2];
 // დაბეჭდე მხოლოდ ის რიცხვები, რომლებიც 10-ზე მეტია.
+
 // let numbers = [4, 15, 7, 22, 9, 30, 2]
 // let i = 0
 // while (i < numbers.length){
@@ -173,7 +176,7 @@
 // do while ციკლით დაბეჭდე ყველა ხილი.
 // let fruits = ["ვაშლი", "ბანანი", "მსხალი", "ატამი"]
 // do{
-//     console.log(i)
+//     console.log(fruits[i])
 //     i++
 // } while (i < fruits.length)
 
