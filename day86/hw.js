@@ -120,9 +120,9 @@ const player = {
   getStats: function() {
     return `${this.name} ${this.team} goals: ${this.goals} assists: ${this.assists}`;
   },
-};
+}
 
-console.log(player.getStats);
+console.log(player.getStats())
 
 
 // 8) შექმენი bankAccount ობიექტი:
@@ -142,7 +142,7 @@ const bankAccount = {
   withdraw(amount) {
     this.balance -= amount;
   },
-};
+}
 
 bankAccount.deposit(100)
 console.log(bankAccount.balance)
@@ -163,10 +163,10 @@ const book = {
   author: "Albert Camus",
   pages: 123,
   currentPage: 100,
-  readpages(number) {
+  readpages: function(number) {
     this.currentPage += number
   },
-  getprogress() {
+  getprogress : function() {
     return this.currentPage
   },
 }
@@ -184,10 +184,10 @@ const product = {
     name:"coca cola",
     price:10,
     quantity:15,
-    sell(amount){
+    sell: function(amount){
         this.quantity = this.quantity - amount
     },
-    gettotalprice(){
+    gettotalprice: function(){
         return this.quantity * this.price
     }
 }
