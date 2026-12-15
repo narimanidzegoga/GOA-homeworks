@@ -52,7 +52,6 @@ body{
     top: 20px;
     border-radius: 10px;
     
-
     
 
 }
@@ -63,11 +62,21 @@ input{
     border-radius: 5px;
     width: 460px;
     height: 56px;
-    border: 1px solid black;
+    border: 1px solid #DEDEDE;
     margin-left: 40px;
     margin-top: 20px;
     padding-left: 20px;
 }
+
+.errortext{
+    display: none;
+    color: #FF7979;
+    font-size: 11px;
+    font-weight: 500;
+    text-align: right;
+
+}
+
 button{
     background-color: #38CC8B;
     color: white;
