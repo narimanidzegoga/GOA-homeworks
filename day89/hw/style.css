@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 20px;
+}
+
+.div1 {
+  margin-bottom: 20px;
+}
+
+#div1 {
+  width: 150px;
+  height: 50px;
+}
+
+button {
+  height: 50px;
+  width: 100px;
+  background-color: black;
+  color: white;
+  margin: 10px 10px 10px 0;
+  cursor: pointer;
+}
+
+#h1 {
+  font-size: 48px;
+  margin-top: 10px;
+}
+
+#p1 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.div2 {
+  width: 150px;
+  height: 150px;
+}
+#div2 {
+  width: 150px;
+  height: 150px;
+}
